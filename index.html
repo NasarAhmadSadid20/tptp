@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>یک پیام برایت دارم</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="screen" id="mainScreen">
+  <section class="card">
+    <div class="mail-icon" aria-hidden="true">🎉</div>
+
+    <p class="small-title">دعوت دوستانه</p>
+
+    <h1>سلام! یک برنامه ویژه در پیش داریم</h1>
+
+    <p class="sub">
+      برای دیدن جزئیات برنامه، لطفاً نامت را وارد کن.
+    </p>
+
+    <form id="messageForm">
+      <label for="nameInput">نام شما</label>
+
+      <input
+        id="nameInput"
+        maxlength="50"
+        placeholder="نام خود را وارد کن"
+        autocomplete="given-name"
+        required
+      >
+
+      <button type="submit">مشاهده جزئیات</button>
+    </form>
+
+    <p class="foot">
+      منتظر دیدارت هستیم! 😊
+    </p>
+  </section>
+</main>
+
+<section class="surprise hidden" id="surprise" aria-live="polite">
+  <div id="snow"></div>
+
+  <div class="surprise-content">
+    <div class="emoji">😂</div>
+
+    <h2 id="surpriseTitle">برفی زدمت!</h2>
+<button class="again" id="againButton">
+      دوباره دیدن
+    </button>
+  </div>
+</section>
+
+  <!-- دکمه کوچک مدیریت: فقط در همین مرورگر کار می‌کند -->
+  <button class="admin-corner" id="adminCorner" type="button" title="نمایش آمار" aria-label="نمایش آمار">◉</button>
+
+  <aside class="admin-panel hidden" id="adminPanel">
+    <div class="admin-top">
+      <div><span class="small-title">بخش خصوصی</span><h2>آمار بازدیدها</h2></div>
+      <button class="close" id="closeAdmin" type="button" aria-label="بستن">×</button>
+    </div>
+    <div class="stats">
+      <div class="stat"><span>تعداد ثبت‌ها</span><strong id="totalVisits">۰</strong></div>
+      <div class="stat"><span>نام‌های یکتا</span><strong id="uniqueNames">۰</strong></div>
+    </div>
+    <div class="list-heading">
+      <h3>افرادی که پیام را باز کرده‌اند</h3>
+      <button class="clear" id="clearVisits" type="button">پاک‌کردن آمار</button>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>نام</th><th>تاریخ و ساعت</th></tr></thead>
+        <tbody id="visitRows"></tbody>
+      </table>
+    </div>
+    <p class="admin-note">اطلاعات فقط در حافظه همین مرورگر ذخیره می‌شود.</p>
+  </aside>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
